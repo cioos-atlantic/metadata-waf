@@ -37,7 +37,7 @@ distribution:
       fr:
         message: Cohere command-a-translate-08-2025, cioos-commons@4c76a84
         verified: false
-  url: https://cioosatlantic.ca/erddap/tabledap/bio_maritimes_glider_MerseySEA022_20190917.html
+  url: https://cioosatlantic.ca/erddap/tabledap/bio_maritimes_glider_SkyeSEA021_20190917.html
 identification:
   abstract:
     en: The Atlantic Zone Monitoring Program (AZMP) was implemented in year 1998 by
@@ -117,15 +117,20 @@ identification:
       fr:
         message: Cohere command-a-translate-08-2025, cioos-commons@4c76a84
         verified: false
+  topic_category:
+  - oceans
 metadata:
   dates:
     publication: '2026-06-12'
-    revision: '2026-06-12T15:39:55.273Z'
+    revision: '2026-12-02T17:16:58.500Z'
   history: []
   identifier: 6bb1991c-cec8-49b9-8fd2-be6c3b92d417
   language: en
   maintenance_note: Generated from https://cioos-siooc.github.io/metadata-entry-form#/en/atlantic/BO44nes72kfY5CVJDWsF9OFXFQk1/-OteMNhNycV2wrbnJfJA
+  metadataScope: Dataset
   naming_authority: ca.cioos
+  resourceType:
+  - oceanographic
   scope: dataset
   use_constraints:
     licence:
